@@ -1,0 +1,13 @@
+{
+  "name": "e-commerce-app",
+  "version": "1.0.0",
+  "scripts": {
+    "backend": "cd backend && npm run server",
+    "admin": "cd admin && npm run dev",
+    "frontend": "cd frontend && npm run dev",
+    "start": "concurrently \"npm run backend\" \"npm run admin\" \"npm run frontend\""
+  },
+  "devDependencies": {
+    "concurrently": "^9.0.0"
+  }
+}
